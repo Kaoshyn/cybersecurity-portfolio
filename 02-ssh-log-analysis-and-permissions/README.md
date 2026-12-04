@@ -129,7 +129,6 @@ Planned activities:
 |---|---|
 | `01-ssh-bruteforce-grep.png` | Filtering `203.0.113.42` and `Failed password` events in `auth.log` |
 | `02-ssh-report-summary.png` | Completed incident report (`rapport.txt`) |
-| `03-permissions-before.png` | Initial `ls -la` output showing misconfigured permissions |
 | `04-permissions-after.png` | Hardened `ls -la` output after applying `chmod` |
 
 **Repository:** `cybersecurity-portfolio`  
