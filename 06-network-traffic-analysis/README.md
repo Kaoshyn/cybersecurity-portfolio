@@ -87,7 +87,7 @@ DNS queries and answers were examined for the client `192.168.64.3` and resolver
 | `example.net` | A | `104.20.21.8`, `172.66.175.59` |
 | `oauth2.googleapis.com` | AAAA | `2a00:1450:400c:c04::5f` |
 | `oauth2.googleapis.com` | A | `142.251.168.95` |
-| `daily-cloudcode-pa.googleapis.com` | A and AAAA | Answers for both address-record types were observed |
+| `daily-cloudcode-pa.googleapis.com` | A | `172.217.119.4`, `172.217.118.4`, `172.217.116.4`, `172.217.114.4`, `172.217.117.4`, `172.217.113.4`, `172.217.112.4`, `172.217.115.4` |\n| `daily-cloudcode-pa.googleapis.com` | AAAA | `2001:4860:4840:400::`, `2001:4860:4843:400::`, `2001:4860:4842:400::`, `2001:4860:4847:400::`, `2001:4860:4846:400::`, `2001:4860:4841:400::`, `2001:4860:4845:400::`, `2001:4860:4844:400::` |
 
 **DNS record interpretation:**
 
